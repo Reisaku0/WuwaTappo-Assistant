@@ -9,7 +9,7 @@
 
 [**⬇ 下载最新版**](../../releases/latest) · [查看兑换码清单](redeem-codes.json) · [问题反馈](../../issues)
 
-国内网盘下载：[百度网盘](https://pan.baidu.com/s/1N1F7sa4I3AaCGTPCgJIN3g?pwd=n5n2) · [夸克网盘](https://pan.quark.cn/s/213f1e25ba28)（提取码 WUZ4） · [迅雷云盘](https://pan.xunlei.com/s/VP7zhGfFX2er1vYsh8vlbncaA1?pwd=3nvy)
+国内网盘下载：[百度网盘](https://pan.baidu.com/s/1N1F7sa4I3AaCGTPCgJIN3g?pwd=n5n2) · [夸克网盘](https://pan.quark.cn/s/213f1e25ba28?pwd=WUZ4) · [迅雷云盘](https://pan.xunlei.com/s/VP7zhGfFX2er1vYsh8vlbncaA1?pwd=3nvy)
 
 </div>
 
