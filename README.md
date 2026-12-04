@@ -9,6 +9,8 @@
 
 [**⬇ 下载最新版**](../../releases/latest) · [查看兑换码清单](redeem-codes.json) · [问题反馈](../../issues)
 
+国内网盘下载：[百度网盘](https://pan.baidu.com/s/1N1F7sa4I3AaCGTPCgJIN3g?pwd=n5n2) · [夸克网盘](https://pan.quark.cn/s/213f1e25ba28)（提取码 WUZ4） · [迅雷云盘](https://pan.xunlei.com/s/VP7zhGfFX2er1vYsh8vlbncaA1?pwd=3nvy)
+
 </div>
 
 <p align="center"><img src="docs/images/home-light.webp" alt="首页（晨光，大窗口）" width="880"></p>
@@ -34,7 +36,7 @@
 ## 三步用上
 
 1. 先装好并登录 WuwaTappo 桌宠（目前适配桌宠 1.0.6）。
-2. 打开 [**Releases 页面**](../../releases/latest)，下载 `WuwaTappo-Assistant-win-x64.zip`（约 47 MB），解压到电脑上任意文件夹。
+2. 打开 [**Releases 页面**](../../releases/latest)（打不开就用上面的国内网盘），下载 `WuwaTappo-Assistant-win-x64.zip`（约 47 MB），全部解压到电脑上任意文件夹。
 3. 双击 `WuwaTappo Assistant.exe`。不用安装，桌宠没开它会替你打开，等十几秒自己就能连上。
 
 > [!TIP]
